@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <title>Todo App</title>
+</head>
+<body class="body" >
+    <div class="container">
+     <header>
+    <p>TODO</p>
+    <div class="toggle-theme">
+      <img class="moon"  src="images/icon-moon.svg" alt="icon dark-mode" width="20px" height="20px" >
+      <img class="sun"    src="images/icon-sun.svg" alt="icon light-mode" width="20px" height="20px" >
+    </div>
+  </header>
+  <main>
+    <div class="newTask">
+       <div class="check">
+      
+       </div>
+       <input class="tarea" type="text" placeholder="Create a new todo..."> 
+    </div>
+    <div class="TaskList">
+      
+        
+    </div>
+    <div class="filter-tasK"  > 
+        <button class="filter-btn " data-filter="all">ALL</button>
+        <button class="filter-btn" data-filter="pending">Active</button>
+        <button class="filter-btn" data-filter="completed">Completed</button>
+    </div>
+  </main>
+  </div>
+    <script type="module" src="src/app.js"></script>
+</body>
+</html>
